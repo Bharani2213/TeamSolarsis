@@ -1,0 +1,32 @@
+[
+  {
+    "sample_id": 1001,
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "solar_panel_detected": true,
+    "number_of_panels": 1,
+    "estimated_rooftop_area_sqft": 18.3,
+    "estimated_capacity_kw": 0.55,
+    "site_classification": "LOW_POTENTIAL"
+  },
+  {
+    "sample_id": 1002,
+    "latitude": 12.9956,
+    "longitude": 77.6603,
+    "solar_panel_detected": true,
+    "number_of_panels": 2,
+    "estimated_rooftop_area_sqft": 36.6,
+    "estimated_capacity_kw": 1.1,
+    "site_classification": "RESIDENTIAL"
+  },
+  {
+    "sample_id": 1003,
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "solar_panel_detected": true,
+    "number_of_panels": 1,
+    "estimated_rooftop_area_sqft": 18.3,
+    "estimated_capacity_kw": 0.55,
+    "site_classification": "LOW_POTENTIAL"
+  }
+]
